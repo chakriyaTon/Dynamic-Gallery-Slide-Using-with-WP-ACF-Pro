@@ -234,3 +234,4 @@ Both shortcodes support multiple instances on the same page without conflicts. E
 ## License
 
 MIT — free to use in personal and commercial projects.
+By Chakriya
